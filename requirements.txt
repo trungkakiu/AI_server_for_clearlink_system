@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+sqlalchemy
+pymysql
+openai
+langgraph
+langchain-core

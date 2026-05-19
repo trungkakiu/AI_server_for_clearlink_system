@@ -1,0 +1,5 @@
+FROM llama3.1
+# Ép 100% các lớp chạy trên GPU (số 33-35 tùy bản)
+PARAMETER num_gpu 35 
+# Giảm bớt sự sáng tạo để chạy nhanh hơn
+PARAMETER temperature 0.7
